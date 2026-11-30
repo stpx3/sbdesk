@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-30 (38): daily chart (1D)
+- Publish page: a 1D row for the daily chart (Stipe), also in the After picker, the live chart and the note pages (orange 1D mark). Server accepts 1D. Fixed the hint "sva četiri" → "sva polja".
+
 ## 2026-11-23 (37): sharper "Slika za X", proper fonts
 - The Before / After picture is drawn at 2x (3200 px wide), charts as large as their shape allows, no wasted space. Fonts are loaded first: Inter (title), IBM Plex Mono (labels), Libre Caslon Display (logo); before, phones fell back to Courier because Consolas / Georgia are Windows fonts (Stipe: bad chart quality, bad font).
 
